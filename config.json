@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "tushar-anmol",
+      "displayName": "Tushar & Anmol Wedding Ceremony",
+      "password": "tusharAnmol",
+      "photoFolder": "photos/alice"
+    },
+    {
+      "id": "Shubham & Vasundhara",
+      "displayName": "Bob",
+      "password": "bob123",
+      "photoFolder": "photos/bob"
+    },
+    {
+      "id": "Spursh & Sonali",
+      "displayName": "Carol",
+      "password": "carol123",
+      "photoFolder": "photos/carol"
+    }
+  ],
+  "session": {
+    "secret": "change-this-to-a-random-secret-string",
+    "maxAgeHours": 24
+  },
+  "azureBlob": {
+    "accountName": "tusharanmol",
+    "containerName": "tushar-anmol"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "photo-gallery",
+  "version": "1.0.0",
+  "description": "Personal photo gallery with per-user login",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "concurrently -k -n SERVER,CLIENT -c magenta,cyan \"nodemon server.js\" \"npm run client:dev\"",
+    "client:dev": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "dependencies": {
+    "@azure/storage-blob": "^12.31.0",
+    "archiver": "^6.0.1",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+}
